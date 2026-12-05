@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+  <title id="title">MrAbragadabra — Beyond the ordinary.</title>
+  <desc id="desc">An emerald-lit abstract chrome ribbon on a near-black background.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111817"/><stop offset=".48" stop-color="#080c0c"/><stop offset="1" stop-color="#060909"/></linearGradient>
+    <radialGradient id="ambient"><stop stop-color="#00d9a0" stop-opacity=".19"/><stop offset="1" stop-color="#00d9a0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2=".95" y2=".8">
+      <stop stop-color="#101817"/><stop offset=".18" stop-color="#354943"/><stop offset=".32" stop-color="#b6cec6"/><stop offset=".40" stop-color="#263b35"/><stop offset=".57" stop-color="#0b1311"/><stop offset=".74" stop-color="#536b63"/><stop offset=".84" stop-color="#b2c6c0"/><stop offset="1" stop-color="#101a17"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#00d9a0" stop-opacity=".05"/><stop offset=".4" stop-color="#00d9a0"/><stop offset=".7" stop-color="#9affdf"/><stop offset="1" stop-color="#00d9a0" stop-opacity=".15"/></linearGradient>
+    <linearGradient id="fade"><stop stop-color="#080c0c"/><stop offset=".68" stop-color="#080c0c" stop-opacity=".96"/><stop offset="1" stop-color="#080c0c" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#90cbb7" stroke-opacity=".055"/></pattern>
+    <clipPath id="frame"><rect width="1000" height="320" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#bg)" d="M0 0h1000v320H0z"/>
+    <path fill="url(#grid)" d="M0 0h1000v320H0z"/>
+    <ellipse cx="820" cy="158" rx="300" ry="250" fill="url(#ambient)"/>
+    <g fill="none" stroke="#72e6c1" stroke-opacity=".13">
+      <circle cx="835" cy="155" r="141" stroke-dasharray="2 7"/>
+      <circle cx="835" cy="155" r="175"/>
+      <path d="M835 4v302M684 155h302" stroke-dasharray="3 9"/>
+    </g>
+    <g transform="translate(804 162) rotate(-35)">
+      <path d="M-187 12C-187-63-101-112 12-112 122-112 188-66 188-6 188 63 111 111 8 111-100 111-187 65-187 12ZM-135 9C-135 43-70 66 8 66 86 66 136 33 136-5 136-40 83-67 12-67-69-67-135-31-135 9Z" fill="url(#chrome)" fill-rule="evenodd" stroke="#687c75" stroke-width=".7"/>
+      <path d="M-183 14C-183-60-101-109 12-109 122-109 184-65 184-6" fill="none" stroke="url(#edge)" stroke-width="2.2"/>
+      <path d="M-135 9C-135 43-70 66 8 66 86 66 136 33 136-5" fill="none" stroke="#00d9a0" stroke-opacity=".65" stroke-width="1.5"/>
+      <path d="M-138-31C-87-71 24-85 104-53" fill="none" stroke="#d7eee5" stroke-opacity=".65" stroke-width="1"/>
+    </g>
+    <g transform="translate(863 167) rotate(38)">
+      <path d="M-160 0C-160-53-88-89 0-89S160-53 160 0 88 89 0 89-160 53-160 0ZM-118 0C-118 30-65 49 0 49S118 30 118 0 65-49 0-49-118-30-118 0Z" fill="url(#chrome)" fill-rule="evenodd" stroke="#61756d" stroke-width=".65"/>
+      <path d="M-156 0C-156-52-87-86 0-86S156-52 156 0" fill="none" stroke="url(#edge)" stroke-width="2"/>
+      <path d="M-118 0C-118 30-65 49 0 49S118 30 118 0" fill="none" stroke="#b3f7de" stroke-opacity=".55"/>
+    </g>
+    <rect x="0" y="0" width="785" height="320" fill="url(#fade)"/>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2">
+      <circle cx="49" cy="43" r="4" fill="#00d9a0"/>
+      <text x="64" y="47" fill="#a5b9b1">PERSONAL DIGITAL SPACE</text>
+      <text x="952" y="47" text-anchor="end" fill="#9ab1a7">01 / IDENTITY</text>
+    </g>
+    <path d="M48 93v103" stroke="#00d9a0" stroke-width="2"/>
+    <text x="70" y="157" fill="#f3f5f4" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="-3.5">MrAbragadabra<tspan fill="#00d9a0">.</tspan></text>
+    <text x="74" y="189" fill="#b9c9c2" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing=".35">Beyond the ordinary.</text>
+    <path d="M48 261h904" stroke="#73978a" stroke-opacity=".26"/>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="1.5">
+      <text x="48" y="286" fill="#a5b9b1">CODE / DESIGN / QUALITY</text>
+      <text x="952" y="286" text-anchor="end" fill="#00d9a0">MRABRAGADABRA.RU</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="999" height="319" rx="18" fill="none" stroke="#60746d" stroke-opacity=".5"/>
+</svg>
