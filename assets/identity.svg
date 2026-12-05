@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
-  <title id="title">MrAbragadabra — Beyond the ordinary.</title>
-  <desc id="desc">An emerald-lit abstract chrome ribbon on a near-black background.</desc>
+  <title id="title">MrAbragadabra — За пределами обыденного.</title>
+  <desc id="desc">Абстрактные хромированные кольца с изумрудной подсветкой на тёмном фоне.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111817"/><stop offset=".48" stop-color="#080c0c"/><stop offset="1" stop-color="#060909"/></linearGradient>
     <radialGradient id="ambient"><stop stop-color="#00d9a0" stop-opacity=".19"/><stop offset="1" stop-color="#00d9a0" stop-opacity="0"/></radialGradient>
@@ -35,15 +35,15 @@
     <rect x="0" y="0" width="785" height="320" fill="url(#fade)"/>
     <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2">
       <circle cx="49" cy="43" r="4" fill="#00d9a0"/>
-      <text x="64" y="47" fill="#a5b9b1">PERSONAL DIGITAL SPACE</text>
-      <text x="952" y="47" text-anchor="end" fill="#9ab1a7">01 / IDENTITY</text>
+      <text x="64" y="47" fill="#a5b9b1">ЛИЧНОЕ ЦИФРОВОЕ ПРОСТРАНСТВО</text>
+      <text x="952" y="47" text-anchor="end" fill="#9ab1a7">01 / ЛИЧНОСТЬ</text>
     </g>
     <path d="M48 93v103" stroke="#00d9a0" stroke-width="2"/>
     <text x="70" y="157" fill="#f3f5f4" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="-3.5">MrAbragadabra<tspan fill="#00d9a0">.</tspan></text>
-    <text x="74" y="189" fill="#b9c9c2" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing=".35">Beyond the ordinary.</text>
+    <text x="74" y="189" fill="#b9c9c2" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing=".35">За пределами обыденного.</text>
     <path d="M48 261h904" stroke="#73978a" stroke-opacity=".26"/>
     <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="1.5">
-      <text x="48" y="286" fill="#a5b9b1">CODE / DESIGN / QUALITY</text>
+      <text x="48" y="286" fill="#a5b9b1">КОД / ДИЗАЙН / КАЧЕСТВО</text>
       <text x="952" y="286" text-anchor="end" fill="#00d9a0">MRABRAGADABRA.RU</text>
     </g>
   </g>
