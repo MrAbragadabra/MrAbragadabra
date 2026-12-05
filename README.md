@@ -1,30 +1,30 @@
 <div align="center">
-  <img src="./assets/identity.svg" alt="MrAbragadabra — Beyond the ordinary." width="100%" />
+  <img src="./assets/identity.svg" alt="MrAbragadabra — За пределами обыденного." width="100%" />
 
   <br />
 
-  <a href="https://mrabragadabra.ru"><strong>Website ↗</strong></a>
+  <a href="https://mrabragadabra.ru"><strong>Личный сайт ↗</strong></a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="https://pipinders.ru"><strong>PIPINDERS ↗</strong></a>
 </div>
 
 <br />
 
-### 01 / Identity
+### 01 / Обо мне
 
-I build for the web and care about how software looks, feels, and works.
+Создаю веб-проекты. Для меня важно не только то, как работает продукт, но и то, как он выглядит и ощущается.
 
-My interests live at the intersection of **development, interface design and software quality**. I like clean systems, thoughtful details and the freedom to experiment.
+Мои интересы — **разработка, дизайн интерфейсов и качество программного обеспечения**. Ценю продуманные детали, чистую архитектуру и свободу экспериментов.
 
-### 02 / Selected project
+### 02 / Проекты
 
 **[PIPINDERS](https://pipinders.ru)**  
-A small Minecraft community built around close-to-vanilla survival. My focus is the technical side: the website, server and infrastructure.
+Камерное Minecraft-сообщество с выживанием, близким к ванильному. Отвечаю за техническую часть проекта: сайт, сервер и инфраструктуру.
 
-[Explore the website ↗](https://pipinders.ru) &nbsp;·&nbsp; [View the source ↗](https://github.com/MrAbragadabra/pipinders)
+[Сайт проекта ↗](https://pipinders.ru) &nbsp;·&nbsp; [Исходный код ↗](https://github.com/MrAbragadabra/pipinders)
 
 ---
 
 <div align="center">
-  <sub>MRABRAGADABRA / DIGITAL IDENTITY</sub>
+  <sub>MRABRAGADABRA / ЦИФРОВАЯ ИДЕНТИЧНОСТЬ</sub>
 </div>
